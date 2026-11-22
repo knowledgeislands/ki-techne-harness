@@ -86,9 +86,3 @@ components = [
 CTRL = "Controller"
 FAB = "Execution fabric"
 OPS = "Operations and delivery"
-
-# -----------------------------------------------------------------------------
-# Relationships
-# -----------------------------------------------------------------------------
-
-[skills.ki-trades]
