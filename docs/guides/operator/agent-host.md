@@ -78,6 +78,7 @@ The `knowledge-islands-techne-agent-host` AWS profile assumes the IAM role `arn:
 ## Before the build
 
 1. In the Tailscale admin console, merge the [tailnet policy](#tailnet-policy) below into the existing policy file. The console is the policy's only record; no repository holds it.
+
 2. With a [Tailscale OAuth client](#key-minting) set up, skip to step 3: the build mints the key itself. Otherwise generate an auth key under **Settings → Keys → Generate auth key**:
    - **Reusable:** off, so the key joins one device only.
    - **Ephemeral:** off, so the node survives a stop and start.
@@ -86,7 +87,9 @@ The `knowledge-islands-techne-agent-host` AWS profile assumes the IAM role `arn:
    - **Expiration:** one day, the shortest the build needs.
 
    Copy the key to the clipboard.
+
 3. Sign in with the administrator profile: run `assume knowledge-islands-techne`. The `knowledge-islands-techne-agent-host` operator role cannot create or tag resources, so it cannot build the host.
+
 4. Store the key without putting it in a command argument, then clear the clipboard:
 
    ```sh
@@ -107,7 +110,9 @@ With a Tailscale OAuth client, `provision.sh` mints the auth key itself whenever
    - **Tags:** `tag:ki-techne-agent-host` only. The tag must already be in `tagOwners`.
 
    The console shows the client ID and secret once.
+
 2. In 1Password, create an **API Credential** item named `ki-techne-agent-host-tailscale-oauth`: put the client ID in **username** and the client secret in **credential**. Paste each straight from the console and clear the clipboard with `pbcopy </dev/null`.
+
 3. Close the console dialog. The secret now lives only in 1Password.
 
 The client secret never leaves the Mac. `mint-tailscale-key.sh` reads it with `op read` at build time, exchanges it for an access token, mints the key and pipes it to `aws ssm put-parameter --value file:///dev/stdin`. The secret, the token and the key stay in shell variables and pipes: no command argument, terminal output or file holds them, and nothing about the client reaches the host, the instance role, Parameter Store or Git. `bun run test` checks that offline against stubbed `op`, `curl` and `aws`.
