@@ -9,11 +9,12 @@ kind: deliver
 status: draft
 horizon: now
 size: l
+assignee: owner
 blocks: []
 blocked_by: []
 baseline_ref: null
 created_at: 2026-10-08T07:32:00Z
-updated_at: 2026-10-27T04:16:43Z
+updated_at: 2026-11-23T03:01:00Z
 ---
 
 # Converge Tools Through Rig
