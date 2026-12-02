@@ -1,6 +1,6 @@
 ---
-areas: { CTRL: 1, FAB: 1, OPS: 27 }
-work: ki.sop.tools
+ki-areas: { CTRL: 1, FAB: 1, OPS: 27 }
+ki-work: ki.sop.tools
 ---
 
 # Roadmap issue ledger

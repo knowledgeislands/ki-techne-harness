@@ -21,8 +21,8 @@ Install and run the operator command from [`knowledgeislands/tools-techne`](http
 
 ## Guides
 
-- [Operator guides](docs/guides/operator/README.md) cover deployed-controller behaviour and harness-owned recovery.
-- [Developer guides](docs/guides/developer/README.md) cover the local toolchain, ownership boundaries and verification workflow.
+- [Operator guides](docs/guides/operator/_index.md) cover deployed-controller behaviour and harness-owned recovery.
+- [Developer guides](docs/guides/developer/_index.md) cover the local toolchain, ownership boundaries and verification workflow.
 
 ## Workspace
 

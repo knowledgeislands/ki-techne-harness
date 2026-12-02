@@ -1,20 +1,20 @@
 ---
-id: KI-TECHNE-OPS-018
-area: OPS
+ki-id: KI-TECHNE-OPS-018
+ki-area: OPS
 title: Converge tools through Rig
-purpose: debt
-project: agent-host
-component: operations
-kind: deliver
-status: draft
-horizon: now
-size: l
-assignee: owner
-blocks: []
-blocked_by: []
-baseline_ref: null
-created_at: 2026-10-08T07:32:00Z
-updated_at: 2026-11-23T03:01:00Z
+ki-purpose: debt
+ki-project: agent-host
+ki-component: operations
+ki-kind: deliver
+ki-status: draft
+ki-horizon: now
+ki-size: l
+ki-assignee: owner
+ki-blocks: []
+ki-blocked-by: []
+ki-baseline-ref: null
+ki-created-at: 2026-10-08T07:32:00Z
+ki-updated-at: 2026-11-23T03:01:00Z
 ---
 
 # Converge Tools Through Rig
