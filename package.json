@@ -45,7 +45,7 @@
   },
   "scripts": {
     "clean": "rm -rf node_modules .turbo dist",
-    "ki:deps:update": "bun update --latest",
+    "ki:deps:update": "bun update --latest --recursive",
     "prepare": "git config core.hooksPath .githooks",
     "self:aws:validate": "bash operations/aws/validate-cloudformation.sh",
     "self:controller:encrypt-secrets": "bash operations/aws/controller/enable-secrets-encryption.sh",
