@@ -14,7 +14,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-08T07:32:00Z
-ki-updated-at: 2026-11-23T03:01:00Z
+ki-updated-at: 2026-12-03T02:53:00Z
 ---
 
 # Converge Tools Through Rig
@@ -190,3 +190,5 @@ On 20 October 2026 the [Techne Programme Focus](https://github.com/knowledgeisla
 ### Release dependency dropped
 
 On 27 October 2026 the roadmap sweep dropped this record's release dependency and moved it to the `future` horizon, Later, under Kris's steer that releases are deprioritised. It no longer waits for a Rig release containing KI-TOOL-RIG-CORE-051 or for a signed `ki` release: vega's `converge.sh` can clone `tools-rig` and `tools-ki` at pinned commits instead of installing releases. Whether `rig status` has been shown clean through a pin bump on the rebuilt vega is a planning consideration when the record is next taken up, no longer a hold.
+
+Once this record is Ready, tools-ki captures retiring `ki estate converge`, whose command surface stays with ki.summit's Tools veneer (12) (ESTATE-CONVERGE-RETIRE, moved here from ki.tools' Held when ki.tools was regrouped for delivery on 3 December 2026).
