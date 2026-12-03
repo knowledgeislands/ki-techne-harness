@@ -6,15 +6,15 @@ ki-purpose: debt
 ki-project: agent-host
 ki-component: operations
 ki-kind: deliver
-ki-status: draft
-ki-horizon: now
+ki-status: cancelled
+ki-resolution: returned
 ki-size: l
 ki-assignee: owner
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-10-08T07:32:00Z
-ki-updated-at: 2026-12-03T02:53:00Z
+ki-updated-at: 2026-12-03T08:20:00Z
 ---
 
 # Converge Tools Through Rig
@@ -138,6 +138,14 @@ The extraction is independently useful: recipes and checkout invocations share o
 ### Mini recap
 
 The approved role source is extracted and its current consumers are rewired, with offline verification. The operator guide carries the lasting path; this record preserves partial authority, evidence and the remaining scope. No further knowledge route or replacement record is needed. Delivery is local only on sol.local; the supervisor receives the exact repository and branch handoff.
+
+## Cancelled
+
+Cancelled 3 December 2026 by Kris (OPS-018 a, REGROUP-BATCH, through Loreward) as returned to ideas. Its remainder is gated on Rig installing `ki`'s signed release, so it goes back to the idea of the agent host vega, under the agent-host Project, in the estate Harbour: cairn's ki-cairn-harbour, `knowledge/maturation/ideas/knowledge-islands/ki-techne-harness/agent-host-vega.md`.
+
+The role extraction delivered under this record stays delivered: the agent-host profile and its pins provider live in `roles/agent-host/`. What returns is the rest: installing the agent host's shared tools, Bun, Node, Codex and `ki`, through `rig apply --profile agent-host` from the one declaration instead of `converge.sh`'s own install steps, by Rig's signed-release install kind or by cloning `tools-rig` and `tools-ki` at pinned commits; minimum versions, Claude Code's install as a self-updating minimum tool, and one authoritative global mise manifest; the tailnet-only listener firewall and its `nftables` package; and, once that work is ready, tools-ki retiring `ki estate converge` (ESTATE-CONVERGE-RETIRE).
+
+Outstanding: the Harbour idea does not yet carry this remainder. Returns to ideas are written into the estate Harbour by cairn.harbour's keeper, so carrying the paragraph above, with the gates, the pilot's lessons and the two merged Goals and Boundaries in Discussion below, into the idea is that keeper's, before this record is pruned.
 
 ## Discussion
 
