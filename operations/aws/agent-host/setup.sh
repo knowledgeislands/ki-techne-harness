@@ -55,7 +55,7 @@ if [[ -n ${profile} ]]; then
 fi
 
 tar_flags=()
-tar --version 2>/dev/null | grep -q bsdtar && tar_flags=(--no-mac-metadata --no-xattrs)
+grep -q bsdtar < <(tar --version 2>/dev/null) && tar_flags=(--no-mac-metadata --no-xattrs)
 
 # The payload replaces the last one; the remote shell quotes the converge arguments.
 remote="set -e; payload=\$HOME/.cache/ki-agent-host/payload; rm -rf \"\$payload\"; mkdir -p \"\$payload\"; chmod 700 \"\$payload\";"

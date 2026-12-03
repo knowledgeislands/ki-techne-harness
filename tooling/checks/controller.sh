@@ -34,7 +34,7 @@ shellcheck \
   "${repo_root}"/deploy/runtime/controller/*.sh \
   "${repo_root}"/deploy/runtime/target/*.sh
 
-if find "${repo_root}" -type d \( -name .venv -o -name venv -o -name __pycache__ \) -print -quit | grep -q .; then
+if grep -q . < <(find "${repo_root}" -type d \( -name .venv -o -name venv -o -name __pycache__ \) -print -quit); then
   echo 'package or cache directory found' >&2
   exit 1
 fi

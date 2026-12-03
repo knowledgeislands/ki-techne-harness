@@ -414,7 +414,7 @@ while read -r path url _; do
   fi
 
   if [[ -f ${dir}/mise.toml ]]; then
-    if ! (cd "${dir}" && "${mise}" trust --show 2>/dev/null) | grep -q ': trusted$'; then
+    if ! grep -q ': trusted$' < <(cd "${dir}" && "${mise}" trust --show 2>/dev/null); then
       "${mise}" trust --quiet "${dir}/mise.toml"
       changed "trusted ${path}/mise.toml"
     fi
@@ -499,7 +499,7 @@ done
 for path in "${declared[@]}"; do
   dir=${workspace}/${path}
   [[ -f ${dir}/.ki.toml ]] || continue
-  "${ki}" repo --repo "${dir}" store list 2>/dev/null | grep -q 'sources: unbound' || continue
+  grep -q 'sources: unbound' < <("${ki}" repo --repo "${dir}" store list 2>/dev/null) || continue
   standin=${HOME}/.local/share/ki/stores/${path##*/}-sources-absent
   mkdir -p "${standin}" && chmod 0555 "${standin}"
   ki_run repo --repo "${dir}" store bind sources "${standin}" --write &&
@@ -612,7 +612,7 @@ fi
 # run without a payload leaves the recipe layer alone.
 for target in "${HOME}"/.claude/*.md; do
   [[ -f ${target} ]] || continue
-  head -n 1 "${target}" | grep -q "^<!-- Rendered for .* from the Mac's chezmoi source" || continue
+  grep -q "^<!-- Rendered for .* from the Mac's chezmoi source" < <(head -n 1 "${target}") || continue
   backup "${target}"
   rm -f "${target}"
   changed "${target} removed, rendered by the retired chezmoi cat path"
