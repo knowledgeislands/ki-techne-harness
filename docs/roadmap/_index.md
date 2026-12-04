@@ -1,5 +1,5 @@
 ---
-ki-areas: { CTRL: 1, FAB: 1, OPS: 27 }
+ki-areas: { CTRL: 1, FAB: 1, OPS: 28 }
 ki-work: ki.sop.tools
 ---
 
@@ -9,4 +9,4 @@ This ledger reserves fixed issuing-area namespaces. Allocate the next work item 
 
 - `CTRL` reserves through `001`.
 - `FAB` reserves through `001`.
-- `OPS` reserves through `027`.
+- `OPS` reserves through `028`.
