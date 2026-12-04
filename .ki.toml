@@ -76,6 +76,7 @@ components = [
   "operations",
   "recipes",
 ]
+project_required = true
 
 [skills.ki-work-roadmap.areas]
 CTRL = "Controller"
