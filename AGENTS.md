@@ -16,7 +16,7 @@ Never place credentials, kubeconfigs, raw Telegram updates, numeric operator ide
 
 ## Change management
 
-Use the local roadmap under `docs/roadmap/` for prospective repository work. Preserve source provenance when moving implementation from another island. Do not push, publish, release or mutate live infrastructure without explicit authority.
+Use the local roadmap under `docs/roadmap/` for prospective repository work. Preserve source provenance when moving implementation from another island. Push finished, verified work to `main` under `ki-git`'s [estate push rule](https://github.com/knowledgeislands/ki-agent-backpack/blob/main/skills/repository/ki-git/references/standard-git.md#431-the-estate-push-rule). Do not publish, release or mutate live infrastructure without explicit authority.
 
 ## Cross-repository choreography
 
