@@ -27,6 +27,11 @@ supported_runtimes = [
 visibility = "public"
 license = "MIT"
 
+[skills.ki-repo.working-areas]
+# The Paperclip analysis is unique design input. Its home is ki-principal's Techne pillar,
+# which needs an enactment record there (KI-TECHNE-OPS-028); remove this keep when it moves.
+keep = ["paperclip-as-techne-prior-art.md"]
+
 [skills.ki-authoring]
 
 # -----------------------------------------------------------------------------
