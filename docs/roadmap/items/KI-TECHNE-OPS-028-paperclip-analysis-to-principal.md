@@ -11,7 +11,7 @@ ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-12-04T09:00:00Z
-ki-updated-at: 2026-12-04T09:00:00Z
+ki-updated-at: 2026-12-17T18:52:54Z
 ---
 
 # KI-TECHNE-OPS-028: Paperclip analysis to Principal
@@ -29,6 +29,8 @@ ki.summit's Estate stocktake (24), step 3 (TECHNE-PAPERCLIP), as written at sour
 Source: [Estate stocktake (24) at store `dab783f6`](https://github.com/krisb/ki-cairn-store/blob/dab783f618bb377dcf7e56bf308bdd1219dd46e3/work/ki/ki.summit/24-estate-stocktake.change.md#5-steps). Handed down to ki.tools under HAND-DOWN a (Regroup for delivery (35), 4.2, 3 December 2026); the step leaves Estate stocktake (24) once this record stands.
 
 Techne is a theme in ki-principal, not a Project; the Paperclip capture-and-rebuild Project it would once have served is cancelled, so the note goes to ki-principal as research under the Techne theme.
+
+The source was enacted on 17 December 2026 as KI-PRINCIPAL-OPS-016 and removed from `+/` here; the record awaits Kris's adoption or acceptance through its lifecycle.
 
 ## Boundary
 
