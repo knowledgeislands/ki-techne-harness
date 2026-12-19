@@ -6,12 +6,13 @@ ki-theme: techne
 ki-priority: low
 ki-size: s
 ki-assignee: work/ki.tools
-ki-status: triage
+ki-status: cancelled
+ki-resolution: merged
 ki-blocks: []
 ki-blocked-by: []
 ki-baseline-ref: null
 ki-created-at: 2026-12-04T09:00:00Z
-ki-updated-at: 2026-12-17T18:52:54Z
+ki-updated-at: 2026-12-19T00:00:00Z
 ---
 
 # KI-TECHNE-OPS-028: Paperclip analysis to Principal
@@ -36,6 +37,10 @@ The source was enacted on 17 December 2026 as KI-PRINCIPAL-OPS-016 and removed f
 
 - **In:** moving the file into ki-principal's place for acquired research, keeping its text and its review date; removing it from `+/` here; repointing any link to its old path.
 - **Out:** revising the analysis or adopting anything from it; the cancelled Paperclip capture-and-rebuild Project; the rest of `+/`.
+
+## Cancelled
+
+Closed on 19 December 2026 with Kris's approval, as merged. The work was delivered as an Enactment record in the ki-principal repository (Enact Paperclip prior art, accepted by Kris the same day): the note now lives in ki-principal's Engineering Practice pillar. The harness no longer holds `+/paperclip-as-techne-prior-art.md` and its `.ki.toml` has no keep entry for it. Nothing is outstanding here.
 
 ## Discussion
 
