@@ -40,7 +40,7 @@ The source was enacted on 17 December 2026 as KI-PRINCIPAL-OPS-016 and removed f
 
 ## Cancelled
 
-Closed on 19 December 2026 with Kris's approval, as merged. The work was delivered as an Enactment record in the ki-principal repository (Enact Paperclip prior art, accepted by Kris the same day): the note now lives in ki-principal's Engineering Practice pillar. The harness no longer holds `+/paperclip-as-techne-prior-art.md` and its `.ki.toml` has no keep entry for it. Nothing is outstanding here.
+Closed as merged. The work was delivered as an Enactment record in the ki-principal repository (Enact Paperclip prior art, accepted): the note now lives in ki-principal's Engineering Practice pillar. The harness no longer holds `+/paperclip-as-techne-prior-art.md` and its `.ki.toml` has no keep entry for it. Nothing is outstanding here.
 
 ## Discussion
 
