@@ -25,7 +25,7 @@ The agent host's shared tools - Bun, Node, Codex and `ki` - are installed by `ri
 
 ## Context
 
-[ADR-KI-PRINCIPAL-003](https://github.com/knowledgeislands/ki-principal/blob/main/Admin/Governance/Decisions/ADR-KI-PRINCIPAL-003-the-agent-host-workstation-model.md) in `ki-principal` records the agent-host workstation model; Kris Brown approved it on 2026-10-08. Its decision 2 stages Rig: stage 1 (TECHNE-TOOLS-OPS-014) declares the `agent-host` profile and observes drift through `rig status`; the pilot installs personal tools through Rig; this record is stage 3.
+[ADR-KI-PRINCIPAL-003](https://github.com/knowledgeislands/ki-principal/blob/main/Admin/Governance/Decisions/ADR-KI-PRINCIPAL-003-the-agent-host-workstation-model.md) in `ki-principal` records the agent-host workstation model; it is approved. Its decision 2 stages Rig: stage 1 (TECHNE-TOOLS-OPS-014) declares the `agent-host` profile and observes drift through `rig status`; the pilot installs personal tools through Rig; this record is stage 3.
 
 This record is gated. It starts only when both conditions hold:
 
@@ -77,7 +77,7 @@ The approved role source is extracted and its current consumers are rewired, wit
 
 ## Cancelled
 
-Cancelled 3 December 2026 by Kris (OPS-018 a, REGROUP-BATCH, through Loreward) as returned to ideas. Its remainder is gated on Rig installing `ki`'s signed release, so it goes back to the idea of the agent host vega, under the agent-host Project, in the estate Harbour: cairn's ki-cairn-harbour, `knowledge/maturation/ideas/knowledge-islands/ki-techne-harness/agent-host-vega.md`.
+Cancelled as returned to ideas. Its remainder is gated on Rig installing `ki`'s signed release, so it goes back to the idea of the agent host vega, under the agent-host Project, in the estate Harbour: cairn's ki-cairn-harbour, `knowledge/maturation/ideas/knowledge-islands/ki-techne-harness/agent-host-vega.md`.
 
 The role extraction delivered under this record stays delivered: the agent-host profile and its pins provider live in `roles/agent-host/`. What returns is the rest: installing the agent host's shared tools, Bun, Node, Codex and `ki`, through `rig apply --profile agent-host` from the one declaration instead of `converge.sh`'s own install steps, by Rig's signed-release install kind or by cloning `tools-rig` and `tools-ki` at pinned commits; minimum versions, Claude Code's install as a self-updating minimum tool, and one authoritative global mise manifest; the tailnet-only listener firewall and its `nftables` package; and, once that work is ready, tools-ki retiring `ki estate converge` (ESTATE-CONVERGE-RETIRE).
 
@@ -93,15 +93,15 @@ Merged from KI-TECHNE-OPS-016 on 2026-10-12: [ADR-KI-PRINCIPAL-003](https://gith
 
 ### Adoption
 
-On 12 October 2026 Kris approved the triage review's proposal as written (state-of-play run, 'TRIAGE-APPROVE (all 13 proposals)'): adopted as `deliver / Hold`. Its existing gates are the hold condition: Rig must install a signed `ki` release, and `rig status` must stay clean through a pin bump. vega has been deleted and is not yet rebuilt, so the second gate cannot clear now. Remote work stays within the Techne Programme Hold. Adoption grants no implementation, acceptance or remote authority.
+Adopted as `deliver / Hold`. Its existing gates are the hold condition: Rig must install a signed `ki` release, and `rig status` must stay clean through a pin bump. vega has been deleted and is not yet rebuilt, so the second gate cannot clear now. Remote work stays within the Techne Programme Hold. Adoption grants no implementation, acceptance or remote authority.
 
 ### Boundary audit handoff
 
-Handed over by `ki-principal` on 2026-10-13. On 2026-10-11 Kris Brown accepted the decisions of the [Rig and Techne boundary audit](https://github.com/knowledgeislands/ki-principal/blob/main/Streams/Projects/agent-host/design/rig-techne-boundary-audit.md) ([Hosts, Roles and Layers](https://github.com/knowledgeislands/ki-principal/blob/main/Pillars/Engineering%20Practice/Architecture/Hosts%2C%20Roles%20and%20Layers.md) summarises them). Decision 5 replaces this record's harness signed-release provider with a built-in signed-release install kind in `tools-rig`, and ADR-KI-PRINCIPAL-003 decision 3 is amended to match. The audit also moves Claude Code's install from the boot script into this record's scope, as a self-updating `minimum` tool. The Boundary above still describes the harness provider; reshaping it is this repository's to do when the record is next planned. Gate 1 then reads "Rig's signed-release install kind installs `ki`", which `tools-rig` delivers. Nothing here changes the record's status, horizon or hold.
+Handed over by `ki-principal`. The decisions of the [Rig and Techne boundary audit](https://github.com/knowledgeislands/ki-principal/blob/main/Streams/Projects/agent-host/design/rig-techne-boundary-audit.md) ([Hosts, Roles and Layers](https://github.com/knowledgeislands/ki-principal/blob/main/Pillars/Engineering%20Practice/Architecture/Hosts%2C%20Roles%20and%20Layers.md) summarises them) are accepted. Decision 5 replaces this record's harness signed-release provider with a built-in signed-release install kind in `tools-rig`, as ADR-KI-PRINCIPAL-003 decision 3 now states. The audit also moves Claude Code's install from the boot script into this record's scope, as a self-updating `minimum` tool. The Boundary above still describes the harness provider; reshaping it is this repository's to do when the record is next planned. Gate 1 then reads "Rig's signed-release install kind installs `ki`", which `tools-rig` delivers. Nothing here changes the record's status, horizon or hold.
 
-### Merged from KI-TECHNE-OPS-025 on 2026-10-14
+### Merged from KI-TECHNE-OPS-025
 
-Kris approved merging KI-TECHNE-OPS-025 into this record on 14 October 2026, in the state-of-play thread's triage burn-down, because it matters only to this record's role-profile reshape when vega is rebuilt. Its Goal and Boundary, carried as written:
+KI-TECHNE-OPS-025 is merged into this record because it matters only to this record's role-profile reshape when vega is rebuilt. Its Goal and Boundary, carried as written:
 
 **Goal.** The agentic-rig role profile, today the Rig `agent-host` profile in `recipes/agent-host/rig.toml`, lives in a recipe-independent `roles/` folder in this repository. The `agent-host` recipe refers to it rather than owning it, so a second recipe, and an owned host such as `sol`, can include the same role without copying it or reaching into another recipe's folder.
 
@@ -114,9 +114,9 @@ Kris approved merging KI-TECHNE-OPS-025 into this record on 14 October 2026, in 
 
 **Dependencies at merge.** Not blocked. It is the sequencing prerequisite for KI-TECHNE-OPS-024's pin-bump tool, which waits for the profile's lasting path. `tools-rig` is separately asked for a way for one agentic-rig role to serve both `sol` and `vega`; this move does not wait for that.
 
-### Merged from KI-TECHNE-OPS-026 on 2026-10-14
+### Merged from KI-TECHNE-OPS-026
 
-Kris approved merging KI-TECHNE-OPS-026 into this record on 14 October 2026, in the state-of-play thread's triage burn-down, because it matters only to this record's role-profile reshape when vega is rebuilt. Its Goal and Boundary, carried as written:
+KI-TECHNE-OPS-026 is merged into this record because it matters only to this record's role-profile reshape when vega is rebuilt. Its Goal and Boundary, carried as written:
 
 **Goal.** The `agent-host` recipe declares Rig's tailnet-only firewall for the listeners its agents start, so a development server, preview or tool port on the host is reachable only from loopback and the tailnet. The AWS stack keeps opening no public inbound port. Kris's Macs and the agent host then share one firewall model.
 
@@ -133,6 +133,6 @@ On 20 October 2026 the [Techne Programme Focus](https://github.com/knowledgeisla
 
 ### Release dependency dropped
 
-On 27 October 2026 the roadmap sweep dropped this record's release dependency and moved it to the `future` horizon, Later, under Kris's steer that releases are deprioritised. It no longer waits for a Rig release containing KI-TOOL-RIG-CORE-051 or for a signed `ki` release: vega's `converge.sh` can clone `tools-rig` and `tools-ki` at pinned commits instead of installing releases. Whether `rig status` has been shown clean through a pin bump on the rebuilt vega is a planning consideration when the record is next taken up, no longer a hold.
+This record's release dependency is dropped and it sits on the `future` horizon, Later, because releases are deprioritised. It no longer waits for a Rig release containing KI-TOOL-RIG-CORE-051 or for a signed `ki` release: vega's `converge.sh` can clone `tools-rig` and `tools-ki` at pinned commits instead of installing releases. Whether `rig status` has been shown clean through a pin bump on the rebuilt vega is a planning consideration when the record is next taken up, no longer a hold.
 
 Once this record is Ready, tools-ki captures retiring `ki estate converge`, whose command surface stays with ki.summit's [Tools veneer (12) at store `81a40096c`](https://github.com/krisb/ki-cairn-store/blob/81a40096c20b7c9823206f171ffc73d5395a67c1/work/ki/ki.summit/12-tools-veneer.change.md#5-steps) (ESTATE-CONVERGE-RETIRE, moved here from ki.tools' Held when ki.tools was regrouped for delivery on 3 December 2026).
